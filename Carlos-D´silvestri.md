@@ -1,0 +1,1 @@
+tengo 26, actualmente estoy cursando 7mo semestre de ing. sistemas de la PUJ (Pontificia Universidad Javeriana). se programar en java, python, go, c++, html, css, javascript.
